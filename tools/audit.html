@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:; worker-src blob:; base-uri 'none'">
+<title>Counting whiteflies · Scoutleaf field notes</title>
+<style>
+@font-face{font-family:DM;src:url(data:font/woff2;base64,@@sans@@) format("woff2");font-weight:100 900}
+@font-face{font-family:Instrument;src:url(data:font/woff2;base64,@@serif@@)}
+@font-face{font-family:Pencil;src:url(data:font/woff2;base64,@@pencil@@)}
+:root{color-scheme:dark;--ink:#f5f0e4;--line:#41433c;--gold:#f2d37c;--muted:#bcbfb4;--serif:Instrument,serif;--leaf:#c1d0af;--warm:#f7b995}
+*{box-sizing:border-box}body{margin:0 auto;background:#181a18;color:var(--ink);font:16px/1.5 DM,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased;max-width:1280px;padding:0 clamp(18px,5vw,66px)}
+header,.brand,.row,nav,.key,button,label{display:flex;align-items:center;gap:12px}
+header,.row{justify-content:space-between}header{height:82px;border-bottom:1px solid var(--line)}
+.brand,h1,h2,h3,strong{font:400 1em/1 var(--serif);letter-spacing:-.026em;margin:0}
+.brand{font-size:35px;text-decoration:none;gap:8px}.brand svg{color:var(--leaf);width:29px}
+a{color:inherit;text-underline-offset:4px}nav{gap:28px}nav a{color:var(--muted);font-size:14px;text-decoration:none}nav a:hover,a:hover{color:var(--gold)}
+h1{font-size:clamp(49px,5.4vw,79px);line-height:1.03}h2{font-size:clamp(35px,3.5vw,50px)}h3{font-size:32px}
+p{margin:0;color:var(--muted);text-wrap:pretty}b{color:var(--ink);font-weight:550}
+.intro{padding:42px 0 34px;display:grid;grid-template-columns:1.4fr 1fr;gap:28px;align-items:center}
+.intro p{max-width:49ch}.pen{font:25px/1.2 Pencil,cursive;color:var(--gold);letter-spacing:0}
+sup{font:20px Pencil,cursive;letter-spacing:0;vertical-align:top;color:var(--gold)}
+button,select,input,label{color:inherit;font:inherit;cursor:pointer;accent-color:var(--gold);touch-action:manipulation}
+button,select{background:#242723;justify-content:center;min-height:44px;border:1px solid #52564f;border-radius:7px;padding:0 12px;transition:background .2s}
+button:hover,select:hover{background:#31352f}button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline-offset:4px;outline:2px solid var(--gold)}
+label{gap:6px;min-height:42px}input{width:17px;height:17px;margin:0}
+.controls{border-block:1px solid var(--line);padding:10px 0;flex-wrap:wrap}
+.controls label{color:var(--muted);gap:12px;font-size:14px}
+select{font-size:16px;color:var(--ink);min-width:0;max-width:100%}
+.grid{display:grid;grid-template-columns:minmax(0,1.64fr) minmax(295px,1fr);gap:clamp(24px,4.4vw,72px);padding:24px 0 46px}
+figure{min-width:0;margin:0}
+#viewport{overflow:auto;max-width:100%;aspect-ratio:1.5;background:#252824;border-radius:4px;scrollbar-color:#756f5b transparent}
+#photo{position:relative;width:100%;min-height:1px}
+img,canvas{display:block;width:100%}canvas{position:absolute;inset:0;height:100%;pointer-events:none}
+#viewport:focus-visible{outline-offset:2px}
+.key{font-size:14px;gap:18px}.key label{gap:8px}.key .dot{font-size:20px;font-weight:700}
+#tools{flex-wrap:wrap;gap:4px;padding:10px 0}#tools button{min-width:68px;font-size:14px}
+#picker{display:grid;grid-template-columns:44px 1fr 44px;gap:8px;margin-bottom:12px}
+#picker button{padding:0;font-size:24px}
+#read{font-size:15px;min-height:3em}
+#read b{display:block;margin-bottom:4px;color:var(--ink)}
+aside{padding:6px 0}aside h2{margin:5px 0 14px}
+#finding{min-height:3em;max-width:43ch;font-size:16px}
+#numbers{margin:22px 0 18px}
+.stat{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:11px 0;gap:12px}
+.stat:last-child{border-bottom:1px solid var(--line)}.stat span{color:var(--muted);font-size:15px}.stat strong{font:30px/1.1 var(--serif);white-space:nowrap}
+#tip{font-size:15px;line-height:1.55;color:var(--leaf)}
+#trial{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center}
+#trial p{margin:14px 0 20px;max-width:44ch}
+#example{width:100%;max-width:360px}
+#examplePhotos{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+#examplePhotos button{align-self:start;background:none;border:0;padding:0;display:block;color:var(--muted);font-size:14px}
+#examplePhotos img{border-radius:3px;margin-bottom:8px}
+#paired .stat strong{font-size:clamp(23px,2.2vw,30px)}
+#trial,#conditions,#method,footer{border-top:1px solid var(--line);padding:32px 0 50px}
+#conditions p,#method p,footer p{margin:14px 0 0;max-width:79ch}
+table{width:100%;border-collapse:collapse;margin:24px 0 8px}td,th{border-bottom:1px solid var(--line);padding:10px 6px;text-align:right;font-weight:400}th{color:var(--muted);font-size:14px}th:first-child,td:first-child{text-align:left;padding-left:0}
+tr:first-child td{color:var(--gold)}small{color:var(--muted);font-size:14px}
+#method>div{display:grid;grid-template-columns:1fr 1fr;gap:34px}footer{font-size:14px}footer p{max-width:97ch}
+[hidden]{display:none!important}
+@media(max-width:840px){#trial{grid-template-columns:1fr;gap:24px}#paired .stat strong{font-size:clamp(20px,5.2vw,27px)}.intro{grid-template-columns:1fr;gap:12px;padding:27px 0}.intro p{max-width:62ch}.grid{grid-template-columns:1fr;gap:18px;padding:18px 0 32px}#numbers{margin:16px 0}#finding{max-width:55ch;min-height:0}aside{border-top:1px solid var(--line);padding-top:22px}#method>div{grid-template-columns:1fr;gap:0}}
+@media(max-width:630px){header{height:66px}.brand{font-size:29px}.brand svg{width:23px}nav{gap:14px}nav a{font-size:13px}
+.controls{gap:4px;border:none;padding:0}.controls label{width:100%;justify-content:space-between}.controls select{flex:1;padding:0 8px}.controls label span{min-width:61px}
+.key{gap:12px;font-size:13px}#tools button{padding:0 8px;min-width:46px}
+#conditions table{font-size:14px}th{font-size:12px}th,td{padding:9px 3px}#read{min-height:0}
+h1{font-size:clamp(40px,10.5vw,56px)}
+}
+@media(prefers-reduced-motion:no-preference){.brand path{stroke-dasharray:120;animation:draw 1.2s ease-out both;animation-delay:.05s}@keyframes draw{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}}
+#tryOwn{color:var(--gold);font-size:14px;background:none;border:none;padding:0}
+#panel{padding:6px 0 34px;border-bottom:1px solid var(--line)}
+#panel p{max-width:71ch;margin:12px 0}
+#panel label{font-size:15px;align-items:flex-start;flex-direction:column}
+#panel input{font-size:16px;cursor:text;width:100%;font-variant-numeric:tabular-nums;border:1px solid #575b50;border-radius:7px;padding:8px 12px;height:46px;background:#222520}
+#panel .pair{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap}
+#panel button{min-height:46px;font-size:15px}
+#panel #chooseOwn{background:var(--gold);color:#191b17;font-weight:550}
+#panel #myResult{color:var(--gold)}
+#panel aside{padding:0;max-width:76ch;border:0}
+#panel table{font-size:14px;margin:12px 0 18px}
+#panel .ownRows{max-height:225px;overflow:auto;margin-bottom:12px}
+#mySummary{color:var(--ink)}
+#trial{scroll-margin:15px}
+#myRows td{overflow-wrap:anywhere}
+@media(max-width:360px){#panel table{table-layout:fixed;font-size:13px}#panel th{font-size:11px}}
+@media(max-width:550px){nav a[href="#method"]{display:none}nav{gap:12px}#panel label,#panel #chooseOwn{width:100%}#tryOwn{font-size:13px}}
+</style></head>
+<body id="top">
+<header>@@BRAND@@<nav><button type="button" id="tryOwn" aria-expanded="false" aria-controls="panel">Test my cards</button><a href="#conditions">Photo tests</a><a href="#method">Method</a></nav></header>
+<main>
+<div class="intro"><h1>Can you trust the count?</h1>
+<p>We checked <b>256 real trap photos</b> against human labels. On one crowded card, Scoutleaf counted 818 against 3,686 labels. Treat every circle as a suggestion.</p></div>
+<section id="panel" hidden>
+<h2>Test your own cards</h2>
+<p>Count the adult whiteflies by hand first. Then choose a photo of the same card, with one side filling the frame. This check uses the browser you’re in. The browser switch below only changes the published results.</p>
+<div class="pair"><label>Your hand count<input type="text" id="reference" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="Enter a whole number"></label>
+<button id="chooseOwn" disabled>Choose photo</button>
+<input type="file" id="uploadOwn" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" hidden></div>
+<p id="myResult" role="status"></p>
+<aside id="mine" hidden>
+<p id="mySummary" aria-live="polite"></p>
+<div class="ownRows"><table><thead><tr><th>Photo</th><th>Hand</th><th>Scan</th><th>Difference</th></tr></thead><tbody id="myRows"></tbody></table></div>
+<div class="pair"><button id="saveOwn">Save results as CSV</button><button id="clearOwn">Clear results</button></div>
+</aside>
+<small>Your photos stay on this device. Results are separate from the 256 public photos and disappear on refresh. The CSV contains counts and differences only. Use each card once.</small>
+</section>
+<div class="row controls">
+<label><span>Photos</span><select id="group"><option value="fresh">74 new · original collection</option><option value="external">28 independent</option><option value="repeat">70 previously tested</option><option value="related">84 near training IDs</option></select></label>
+<label><span>Browser</span><select id="browser"><option value="chromium">Chromium</option><option value="webkit">WebKit</option></select></label>
+</div>
+<div class="grid">
+<figure>
+<div id="picker"><button id="back" aria-label="Previous photo">←</button><select id="choose" aria-label="Choose trap photo"></select><button id="next" aria-label="Next photo">→</button></div>
+<div id="viewport" tabindex="0" role="region" aria-label="Photo and count overlay. Scroll to explore when zoomed."><div id="photo"><img id="trap" alt=""><canvas aria-hidden="true"></canvas></div></div>
+<div id="tools" class="row"><div class="key"><label><input type="checkbox" checked id="ai">○ Scoutleaf</label><label><input type="checkbox" checked id="human">+ Labels</label></div><button id="zoom">Zoom 2×</button></div>
+<figcaption id="read" aria-live="polite"></figcaption></figure>
+<aside aria-live="polite"><span class="pen" id="sample"></span><h2 id="headline"></h2><p id="finding"></p><div id="numbers"></div><p id="tip"></p></aside>
+</div>
+<section id="trial">
+<div><h2>Did the catch really fall?</h2>
+<p>Imagine two cards hung for equal periods. Compare the first scan with the human counts. These examples pair unrelated photos to show how counting errors can change a trend.</p>
+<select id="example" aria-label="Example comparison"><option value="1221,1135">An apparent drop</option><option value="1005,1175">A reversal</option><option value="1209,1207">The practice pair</option></select>
+</div>
+<div><div id="examplePhotos"></div><div id="paired" aria-live="polite"></div></div>
+</section>
+<section id="conditions">
+<h2>What changes the count?</h2>
+<p id="sim"></p>
+<table id="simulation"><thead><tr><th>Photo</th><th>Auto counts</th><th>Within two</th><th>Avg. error</th></tr></thead><tbody></tbody></table>
+<small>Average absolute difference from the label total, in whiteflies per automatically counted photo. The wide view uses a simulated border. Its crop uses the known edges.</small>
+</section>
+<section id="method">
+<h2>Reading the evidence</h2>
+<div><div>
+<p><b>All 256 photos were outside the 56 used for fitting.</b> The demo photo, 1241, was used in training. Of 228 other photos from the same collection, 74 were new and outside training number blocks. Another 70 had been tested before. We separated the remaining 84 because their IDs share blocks of ten with training photos.</p>
+<p>Distinct files can show related traps. Thirty-one of the 74 new photos share a date with at least one training image. The 28 independent photos come from a different project, with two species of whitefly and no empty cards.</p>
+</div><div>
+<p><b>An exact count can still include wrong circles.</b> For the first collection, each suggested center can match one unused whitefly box containing it. We take the closest box center in case of overlap. Precision measures how many circles matched. Recall measures how many labels were found.</p>
+<p>For the independent photos we compare totals only. Crosses show the authors’ points. Manual requests have no score. Browser image decoding and resizing can change results. <span id="compare"></span></p>
+</div></div>
+<p><b>These tests measure counts only.</b> They do not establish phone performance, crop damage, spray effectiveness or savings. The photos were scanned at their original size through the local app. The previews below the photo selector are smaller JPEG copies. Zoom enlarges these copies.</p>
+<p id="versions"></p>
+</section>
+</main>
+<footer>
+<h3>Photo credits</h3>
+<p>M. Deserno and A. Briassouli with C. Vey, <a href="https://github.com/md-121/yellow-sticky-traps-dataset/tree/89509c79ee485450606f9e3d11d1ed75dc6e29e9">corrected yellow sticky traps</a>, based on <a href="https://doi.org/10.4121/uuid:8b8ba63a-1010-4de7-a7fb-6f9e3baf128e">Nieuwenhuizen et al.</a>, CC0.</p>
+<p>L. Ciampi, V. Zeni, L. Incrocci, A. Canale, G. Benelli, F. Falchi, G. Amato and S. Chessa, <a href="https://zenodo.org/records/7801239">Pest Sticky Traps, 2023</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Scoutleaf resized and recompressed these previews and added switchable annotations.</p>
+</footer>
+<script type="text/plain" id="licenses">@@LICENSES@@</script>
+<noscript>Open this file with JavaScript enabled to inspect the photos and count results.</noscript>
+<script id="detector">@@DETECT@@</script>
+<script>globalThis.weights=@@WEIGHTS@@;
+@@LENS@@
+</script>
+<script>@@OWN@@</script>
+<script>
+'use strict'
+const $=s=>document.querySelector(s), {scores,versions}=@@SCORES@@, cards=@@CARDS@@
+const fmt=x=>x.toLocaleString('en-US',{maximumFractionDigits:2}), pct=x=>(x*100).toFixed(1)+'%',ratio=(x,n)=>`${x} / ${n}`
+const group=$('#group'), engine=$('#browser'), choose=$('#choose'), viewport=$('#viewport')
+let subset,selected,zoom=1
+const id=p=>String(p.id).replace('pst_','')
+function step(k){choose.selectedIndex=(choose.selectedIndex+k+subset.length)%subset.length;show()}
+$('#next').onclick=()=>step(1)
+$('#back').onclick=()=>step(-1)
+function setZoom(value){
+  const u=(viewport.scrollLeft+viewport.clientWidth/2)/viewport.scrollWidth
+  const v=(viewport.scrollTop+viewport.clientHeight/2)/viewport.scrollHeight
+  zoom=value
+  $('#photo').style.width=100*zoom+'%'
+  viewport.scrollLeft=zoom===1?0:u*viewport.scrollWidth-viewport.clientWidth/2
+  viewport.scrollTop=zoom===1?0:v*viewport.scrollHeight-viewport.clientHeight/2
+  $('#zoom').textContent=zoom===4?'Fit card':'Zoom '+(zoom*2)+'×'
+}
+$('#zoom').onclick=()=>setZoom(zoom===4?1:zoom*2)
+function draw(){
+  const p=selected, result=p[engine.value], c=$('canvas')
+  const scale=2200/p.width
+  c.width=2200;c.height=Math.round(p.height*scale)
+  const ctx=c.getContext('2d')
+  ctx.scale(scale,scale)
+  const dense=p.labels.length>300
+  const r=p.width*(dense ? .0036 : .0105)
+  function path(color){
+    ctx.strokeStyle='rgba(255,255,246,.92)';ctx.lineWidth=(dense?4:7)/scale;ctx.stroke()
+    ctx.strokeStyle=color;ctx.lineWidth=(dense?2:4.5)/scale;ctx.stroke()
+  }
+  if($('#ai').checked){
+    ctx.beginPath()
+    for(const [x,y] of result.points){ctx.moveTo(x+r,y);ctx.arc(x,y,r,0,2*Math.PI)}
+    path('#082b34')
+  }
+  if($('#human').checked){
+    ctx.beginPath()
+    const t=r*.51
+    for(let [x,y,a,b] of p.labels){
+      if(a!=null){x=(x+a)/2;y=(y+b)/2}
+      ctx.moveTo(x-t,y);ctx.lineTo(x+t,y);ctx.moveTo(x,y-t);ctx.lineTo(x,y+t)
+    }
+    path('#981235')
+  }
+}
+function show(){
+  selected=subset[choose.selectedIndex]
+  const p=selected, r=p[engine.value], labels=p.labels.length
+  const img=$('#trap')
+  const caption=r.n===null?`Manual count requested · ${fmt(labels)} labels`:`${fmt(r.n)} circles · ${fmt(labels)} labels`
+  img.alt=`Sticky trap ${id(p)}. ${caption}.`
+  viewport.style.aspectRatio=$('#photo').style.aspectRatio=`${p.width}/${p.height}`
+  img.src='data:image/jpeg;base64,'+p.jpg
+  let note
+  if(r.hits){
+    const n=r.hits.filter(x=>x!=null).length
+    note=`${n} matched, ${r.n-n} extra, ${labels-n} missed.`
+    if(r.n===labels&&n!==labels)note+=' The total is right by coincidence.'
+  }else if(r.n===null) note=r.warning||'No automatic count.'
+  else note=(r.n===labels?'Exact total.':`${fmt(Math.abs(r.n-labels))} ${r.n>labels?'above':'below'} the label total.`)+' Only totals are scored here.'
+  if(r.n!==null&&r.warning)note+=' '+r.warning
+  $('#read').replaceChildren(Object.assign(document.createElement('b'),{textContent:caption}),document.createTextNode(note))
+  setZoom(1);draw()
+}
+$('#human').onchange=$('#ai').onchange=draw
+choose.onchange=show
+function compare(){
+ const pair=$('#example').value.split(',').map(key=>cards.find(p=>id(p)===key))
+ $('#examplePhotos').replaceChildren(...pair.map((photo,i)=>{
+   const button=document.createElement('button')
+   const im=new Image()
+   im.src='data:image/jpeg;base64,'+photo.jpg;im.alt=''
+   button.append(im,document.createTextNode('Inspect '+id(photo)+' ↗'))
+   button.onclick=()=>{
+     group.value=photo.group
+     refresh(true)
+     choose.value=id(photo);show()
+     viewport.focus({preventScroll:true})
+     $('#picker').scrollIntoView({block:'start'})
+   }
+   return button
+ }))
+ function line(title,[a,b]){
+   const row=document.createElement('div')
+   row.className='stat'
+   const change=a===b?'unchanged':(Math.round(100*Math.abs(b-a)/a)+'% '+(b>a?'higher':'lower'))
+   const text=a===null||b===null?'Hand count needed':a+' → '+b+'  ·  '+change
+   row.append(Object.assign(document.createElement('span'),{textContent:title}),Object.assign(document.createElement('strong'),{textContent:text}))
+   return row
+ }
+ $('#paired').replaceChildren(line(engine.selectedOptions[0].text,pair.map(p=>p[engine.value].n)),line('Labels',pair.map(p=>p.labels.length)))
+}
+$('#example').onchange=compare
+function refresh(fresh){
+ const key=group.value, source=scores[engine.value], m=source[key].original
+ const ext=key==='external'
+ if(fresh){
+   subset=cards.filter(p=>p.group===key).sort((a,b)=>Math.abs(b.labels.length-b.chromium.n)-Math.abs(a.labels.length-a.chromium.n)||id(a).localeCompare(id(b)))
+   choose.replaceChildren(...subset.map((p,i)=>new Option(`${i+1} of ${subset.length}   ·   Photo ${id(p)}`,id(p))))
+   choose.selectedIndex=0
+ }
+ $('#sample').textContent={fresh:'New photos, same collection',external:'Independent collection',repeat:'Earlier evaluations',related:'Near training photos'}[key]
+ $('#headline').textContent=`${m.withinTwo} of ${m.automatic} within two`
+ $('#finding').textContent=ext
+   ?`Scoutleaf counted too few on ${m.under} photos. ${m.manual?`It asked for a hand count on ${m.manual} others with ${fmt(m.allLabels-m.labels)} labels between them.`:`The largest error was ${fmt(m.maximum)} whiteflies.`}`
+   :`These counts were within two whiteflies of the label total. Scoutleaf also marked ${m.falseAlerts} of ${m.blanks} photos with no labeled whiteflies.`
+ const values=[['Exact totals',ratio(m.exact,m.automatic)],['Average absolute error',fmt(m.mae)],['Largest error',fmt(m.maximum)]]
+ if(ext)values.push(['Automatic counts',ratio(m.automatic,m.total)],['Within 20% of labels',ratio(m.within20,m.positive)])
+ else values.push(['Precision',pct(m.precision)],['Recall',pct(m.recall)])
+ $('#numbers').replaceChildren(...values.map(([name,value])=>{
+   const d=document.createElement('div');d.className='stat'
+   d.append(Object.assign(document.createElement('span'),{textContent:name}), Object.assign(document.createElement('strong'),{textContent:value}))
+   return d
+ }))
+ $('#tip').textContent=ext?'Count crowded cards by hand. With so many missed insects, a lower total can be misleading.':'Photos are ordered by Chromium’s largest count errors first. Toggle the crosses and circles to check the same spot.'
+ const tests=source.fresh
+ $('#conditions').hidden=!tests.wide
+ if(tests.wide){
+  $('#sim').textContent=`We changed the same 74 new photos in ten ways. In ${engine.selectedOptions[0].text}, adding space around the card gave an average error of ${fmt(tests.wide.mae)}. Cropping the wide image back to the card gave ${fmt(tests['wide-crop'].mae)}. These simulations add no new field photos.`
+  const names={original:'Original',wide:'Wide view','wide-crop':'Wide, then cropped',bright:'Brighter',dim:'Darker',shadow:'Side shadow',glare:'Glare',rotate:'Turned 90°',compressed:'JPEG quality 45%',medium:'1,600 px',small:'900 px'}
+  $('#simulation tbody').replaceChildren(...Object.entries(names).map(([mode,label])=>{
+    const r=tests[mode],tr=document.createElement('tr')
+    for(const v of [label,ratio(r.automatic,r.total),ratio(r.withinTwo,r.automatic),fmt(r.mae)])tr.insertCell().textContent=v
+    return tr
+  }))
+ }
+ compare();show()
+}
+group.onchange=()=>refresh(true);engine.onchange=()=>refresh(false)
+const paired=cards.filter(p=>p.group==='external'&&p.webkit.n!==null&&p.chromium.n!==null)
+const err=e=>fmt(paired.reduce((n,p)=>n+Math.abs(p[e].n-p.labels.length),0)/paired.length)
+$('#compare').textContent=`On the ${paired.length} independent photos both browsers counted, average absolute error was ${err('chromium')} in Chromium and ${err('webkit')} in WebKit.`
+$('#versions').textContent=`Chromium ${versions.chromium}  ·  WebKit ${versions.webkit}`
+function start(){
+ const item=cards.find(p=>location.hash==='#photo-'+id(p))
+ if(!item)return
+ group.value=item.group
+ refresh(true)
+ choose.value=id(item)
+ show()
+}
+refresh(true)
+start()
+window.addEventListener('hashchange',start)
+</script></body></html>

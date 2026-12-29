@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171918">
+<meta name="description" content="Check whiteflies before and after a spray. Count a yellow sticky card, compare fresh cards per day, and keep plant observations together in one private journal.">
+<title>Scoutleaf • Sticky trap journal</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect fill='%23171918' width='40' height='40' rx='9'/%3E%3Cpath d='M7 32Q4 9 33 7Q37 31 11 31L29 11Z' fill='%23f1d478'/%3E%3C/svg%3E">
+__WEB__
+<style>__STYLES__</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<div class="wrap">
+<header id="mast">__BRAND__<nav aria-label="Notebook"><button data-go="guide" id="guide">Field guide</button><button data-go="journal" class="book" id="journalLink">Journal</button></nav></header>
+<div id="practice" hidden><span>Demo greenhouse <span class="wide"> / Practice records only</span></span><button data-go="exit">Exit demo</button></div>
+<div id="volatile" hidden role="alert">Storage unavailable. Changes will last until you reload. Export your journal before closing this tab.</div>
+<main id="main" tabindex="-1"></main>
+</div>
+<input type="file" id="camera" accept="image/*" capture="environment" hidden>
+<input type="file" id="photos" accept="image/*" hidden>
+<dialog id="sheet" aria-labelledby="dialogTitle"></dialog>
+<div class="drop" hidden>Drop a trap photo here</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>This notebook needs JavaScript enabled to count whiteflies locally.</noscript>
+<script id="detector">__ENGINE__</script>
+<script>__BUNDLE__</script>
+</body></html>

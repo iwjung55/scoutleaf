@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 210 150" width="210" height="150" fill="none" stroke="#163926" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5">
+ <defs>
+  <g id="wing">
+   <path d="M-3-17Q-9-25-17-23L-22-26M-6-10L-17-14L-24-11M-12-7L-19-6L-26-1M-16 6L-20 7L-23 14"/>
+   <path stroke-width=".9" d="M-12-21L-15-24M-19-24L-21-26M-18-14L-21-14M-20-5L-24-4M-20 8L-20 12"/>
+   <path d="M-1-7Q-5-15-11-8C-18 2-20 17-15 22C-11 26-6 21-4 14Q-1 6-1-7Z"/>
+   <path stroke-width="1.1" d="M-3-9Q-10-5-12 14M-7-4L-6 10M-8-6L-12-4"/>
+   <path stroke-width=".64" d="M-13-1Q-19 14-15 19M-12 2Q-15 10-14 16M-4-5L-5 2M-5-5L-6-2M-6 14L-8 19M-9 17L-10 21M-12 18L-12 21M-13 19L-14 20"/>
+   <ellipse fill="#163926" cx="-4.5" cy="-14.9" rx="1.7" ry="2.3"/>
+  </g>
+  <path id="cut" stroke-width=".85" d="M0 46L-2 49M3 46L1 49M6 46L4 49M9 45L7 48M12 44L10 48M15 43L13 47M18 42L16 46"/>
+ </defs>
+ <g transform="translate(83 61) rotate(38)">
+  <path fill="#ffde36" d="M65-8L112-9Q121-9 122 0Q121 9 112 9L65 8Z"/>
+  <path d="M50-5H58M50 5H58M58-7Q61-10 65-8V8Q61 10 58 7ZM67-8V8M70-8V8M118-6Q121 5 115 6L70 6"/>
+  <path stroke-width=".85" d="M52-4V5M55-4V5M59-4L63-6M59 0L63-2M59 4L63 2M60 7L63 6M73-5L112-6M73-3L92-4M72 3H114M73 5H116M76 1L102 1M113-3Q117-3 117 1"/>
+  <path stroke-width="2" d="M-50 0A50 50 0 1 0 50 0A50 50 0 1 0-50 0"/>
+  <circle r="44.5"/>
+  <circle r="42.1" stroke-width=".85"/>
+  <use xlink:href="#cut"/><use xlink:href="#cut" transform="rotate(23)"/><use xlink:href="#cut" transform="rotate(46)"/><use xlink:href="#cut" transform="rotate(69)"/><use xlink:href="#cut" transform="rotate(92)"/><use xlink:href="#cut" transform="rotate(-23)"/><use xlink:href="#cut" transform="rotate(-46)"/><use xlink:href="#cut" transform="rotate(-69)"/><use xlink:href="#cut" transform="rotate(-92)"/>
+  <path stroke-width=".8" d="M-39-26Q-29-42-8-46M-22-42L-15-45M5-47Q17-46 25-40M34-33L37-29M-36-12Q-32-25-23-30M-38-5L-38-7M16 35Q25 31 30 23M21 34L25 31"/>
+ </g>
+ <g transform="translate(83 61) rotate(-23)">
+  <path fill="#ffde36" d="M-3-12C-8-21 8-21 3-12Q6-7 4-2L2 13Q0 20-2 13L-4-2Q-6-7-3-12Z"/>
+  <path stroke-width=".95" d="M-3-12H3M-3-9Q0-11 3-9M-2-5H2M-2-2H2M-2 1H2M-2 4H2M-2 7H2M-2 10H2M-1 13H1"/>
+  <use xlink:href="#wing"/><use xlink:href="#wing" transform="scale(-1 1)"/>
+ </g>
+</svg>

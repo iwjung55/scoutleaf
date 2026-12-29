@@ -1,0 +1,1481 @@
+engine,mode,source,group,split,photo,labels,automatic,marks,signed_error,absolute_error,matched,extra,missed,warning,width,height,version
+chromium,rotate,primary,fresh,unseen,1003,65,True,70,5,5,62,8,3,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1003,65,True,45,-20,20,42,3,23,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1003,65,True,64,-1,1,60,4,5,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1003,65,True,56,-9,9,54,2,11,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1003,65,True,25,-40,40,22,3,43,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1003,65,True,69,4,4,62,7,3,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1003,65,True,62,-3,3,57,5,8,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1003,65,True,76,11,11,63,13,2,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1003,65,True,65,0,0,61,4,4,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1003,65,True,61,-4,4,59,2,6,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1003,65,True,70,5,5,63,7,2,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1003,65,True,49,-16,16,47,2,18,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1003,65,True,66,1,1,61,5,4,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1003,65,True,57,-8,8,55,2,10,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1003,65,True,22,-43,43,19,3,46,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1003,65,True,69,4,4,63,6,2,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1003,65,True,64,-1,1,59,5,6,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1003,65,True,72,7,7,64,8,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1003,65,True,65,0,0,60,5,5,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1003,65,True,63,-2,2,59,4,6,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1004,44,True,40,-4,4,38,2,6,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1004,44,True,31,-13,13,31,0,13,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1004,44,True,39,-5,5,37,2,7,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1004,44,True,33,-11,11,33,0,11,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1004,44,True,26,-18,18,25,1,19,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1004,44,True,40,-4,4,38,2,6,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1004,44,True,35,-9,9,34,1,10,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1004,44,True,48,4,4,41,7,3,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1004,44,True,37,-7,7,35,2,9,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1004,44,True,37,-7,7,35,2,9,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1004,44,True,41,-3,3,39,2,5,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1004,44,True,36,-8,8,35,1,9,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1004,44,True,38,-6,6,36,2,8,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1004,44,True,35,-9,9,34,1,10,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1004,44,True,24,-20,20,23,1,21,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1004,44,True,41,-3,3,38,3,6,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1004,44,True,36,-8,8,35,1,9,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1004,44,True,51,7,7,43,8,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1004,44,True,40,-4,4,37,3,7,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1004,44,True,38,-6,6,37,1,7,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1005,28,True,27,-1,1,27,0,1,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1005,28,True,27,-1,1,27,0,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1005,28,True,27,-1,1,27,0,1,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1005,28,True,28,0,0,28,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1008,36,True,34,-2,2,34,0,2,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1008,36,True,35,-1,1,34,1,2,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1008,36,True,35,-1,1,34,1,2,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1008,36,True,34,-2,2,33,1,3,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1008,36,True,31,-5,5,31,0,5,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1008,36,True,35,-1,1,34,1,2,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1008,36,True,34,-2,2,34,0,2,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1008,36,True,35,-1,1,34,1,2,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1008,36,True,35,-1,1,34,1,2,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1008,36,True,33,-3,3,32,1,4,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1008,36,True,34,-2,2,34,0,2,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1008,36,True,32,-4,4,32,0,4,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1008,36,True,35,-1,1,34,1,2,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1008,36,True,33,-3,3,32,1,4,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1008,36,True,31,-5,5,31,0,5,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1008,36,True,35,-1,1,34,1,2,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1008,36,True,36,0,0,35,1,1,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1008,36,True,36,0,0,35,1,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1008,36,True,35,-1,1,34,1,2,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1008,36,True,33,-3,3,32,1,4,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1009,173,True,174,1,1,169,5,4,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1009,173,True,160,-13,13,158,2,15,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1009,173,True,169,-4,4,165,4,8,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1009,173,True,168,-5,5,165,3,8,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1009,173,True,114,-59,59,114,0,59,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1009,173,True,171,-2,2,167,4,6,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1009,173,True,170,-3,3,165,5,8,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1009,173,True,174,1,1,168,6,5,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1009,173,True,171,-2,2,166,5,7,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1009,173,True,169,-4,4,165,4,8,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1009,173,True,174,1,1,169,5,4,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1009,173,True,164,-9,9,162,2,11,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1009,173,True,170,-3,3,166,4,7,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1009,173,True,169,-4,4,166,3,7,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1009,173,True,112,-61,61,111,1,62,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1009,173,True,172,-1,1,167,5,6,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1009,173,True,172,-1,1,167,5,6,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1009,173,True,170,-3,3,165,5,8,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1009,173,True,168,-5,5,163,5,10,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1009,173,True,170,-3,3,166,4,7,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1013,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1014,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1015,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1015,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1015,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1015,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1015,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1015,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1017,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1017,0,True,1,1,1,0,1,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1017,0,True,3,3,3,0,3,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1017,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1017,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1017,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1017,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1017,0,True,3,3,3,0,3,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1017,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1017,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1017,0,True,2,2,2,0,2,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1017,0,True,1,1,1,0,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1017,0,True,3,3,3,0,3,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1017,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1017,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1017,0,True,2,2,2,0,2,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1017,0,True,3,3,3,0,3,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1017,0,True,3,3,3,0,3,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1017,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1017,0,True,1,1,1,0,1,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1018,0,True,1,1,1,0,1,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1018,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1018,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1020,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1024,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1024,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1024,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1024,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1024,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1024,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1024,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1024,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1024,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1024,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1024,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1024,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1024,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1024,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1024,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1024,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1024,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1024,0,True,4,4,4,0,4,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1024,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1024,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1025,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1025,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1025,0,True,4,4,4,0,4,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1025,0,True,2,2,2,0,2,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1025,0,True,2,2,2,0,2,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1025,0,True,2,2,2,0,2,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1025,0,True,5,5,5,0,5,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1025,0,True,1,1,1,0,1,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1027,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1027,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1027,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1027,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1027,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1027,0,True,2,2,2,0,2,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1027,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1027,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1027,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1027,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1028,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1030,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1031,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1032,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1033,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1033,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1033,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1033,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1037,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1040,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1040,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1040,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1043,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1043,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1043,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1043,0,True,2,2,2,0,2,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1043,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1043,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1046,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1046,0,True,3,3,3,0,3,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1046,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1047,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1047,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1047,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1047,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1047,0,True,1,1,1,0,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1047,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1047,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1047,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1048,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1048,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1048,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1048,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1048,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1070,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1071,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1071,0,True,9,9,9,0,9,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1071,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1071,0,True,6,6,6,0,6,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1071,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1071,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1072,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1072,0,True,3,3,3,0,3,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1072,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1075,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1075,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1078,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1078,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1080,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1080,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1084,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1085,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1085,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1087,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1087,0,True,4,4,4,0,4,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1087,0,True,9,9,9,0,9,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1087,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1088,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1088,0,True,3,3,3,0,3,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1088,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1088,0,True,3,3,3,0,3,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1088,0,True,0,0,0,0,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1131,3,True,3,0,0,3,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1131,3,True,2,-1,1,1,1,2,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1131,3,True,2,-1,1,2,0,1,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1131,3,True,1,-2,2,1,0,2,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1131,3,True,0,-3,3,0,0,3,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1131,3,True,3,0,0,3,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1131,3,True,2,-1,1,2,0,1,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1131,3,True,3,0,0,3,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1131,3,True,2,-1,1,2,0,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1131,3,True,1,-2,2,1,0,2,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1131,3,True,3,0,0,3,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1131,3,True,2,-1,1,2,0,1,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1131,3,True,3,0,0,3,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1131,3,True,2,-1,1,2,0,1,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1131,3,True,0,-3,3,0,0,3,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1131,3,True,3,0,0,3,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1131,3,True,3,0,0,3,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1131,3,True,3,0,0,3,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1131,3,True,2,-1,1,2,0,1,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1131,3,True,1,-2,2,1,0,2,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1135,31,True,29,-2,2,29,0,2,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1135,31,True,26,-5,5,26,0,5,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1135,31,True,31,0,0,30,1,1,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1135,31,True,28,-3,3,28,0,3,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1135,31,True,7,-24,24,7,0,24,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1135,31,True,28,-3,3,28,0,3,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1135,31,True,29,-2,2,29,0,2,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1135,31,True,31,0,0,30,1,1,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1135,31,True,30,-1,1,30,0,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1135,31,True,28,-3,3,28,0,3,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1135,31,True,30,-1,1,30,0,1,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1135,31,True,28,-3,3,28,0,3,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1135,31,True,29,-2,2,29,0,2,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1135,31,True,29,-2,2,29,0,2,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1135,31,True,8,-23,23,8,0,23,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1135,31,True,29,-2,2,29,0,2,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1135,31,True,28,-3,3,28,0,3,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1135,31,True,30,-1,1,30,0,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1135,31,True,27,-4,4,27,0,4,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1135,31,True,26,-5,5,26,0,5,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1136,7,True,5,-2,2,5,0,2,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1136,7,True,9,2,2,7,2,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1136,7,True,5,-2,2,5,0,2,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1136,7,True,9,2,2,7,2,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1136,7,True,7,0,0,6,1,1,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1136,7,True,8,1,1,7,1,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1137,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1137,7,True,8,1,1,7,1,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1137,7,True,9,2,2,7,2,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1137,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1137,7,True,5,-2,2,5,0,2,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1137,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1137,7,True,7,0,0,7,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1137,7,True,9,2,2,7,2,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1137,7,True,7,0,0,6,1,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1137,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1137,7,True,8,1,1,7,1,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1137,7,True,8,1,1,7,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1137,7,True,8,1,1,7,1,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1137,7,True,7,0,0,7,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1137,7,True,5,-2,2,5,0,2,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1137,7,True,8,1,1,7,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1137,7,True,7,0,0,7,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1137,7,True,9,2,2,7,2,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1137,7,True,6,-1,1,6,0,1,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1137,7,True,7,0,0,7,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1139,0,True,3,3,3,0,3,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1139,0,True,0,0,0,0,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1139,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1139,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1139,0,True,0,0,0,0,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1139,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1139,0,True,1,1,1,0,1,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1139,0,True,3,3,3,0,3,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1139,0,True,3,3,3,0,3,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1139,0,True,2,2,2,0,2,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1139,0,True,3,3,3,0,3,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1139,0,True,1,1,1,0,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1139,0,True,2,2,2,0,2,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1139,0,True,1,1,1,0,1,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1139,0,True,0,0,0,0,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1139,0,True,3,3,3,0,3,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1139,0,True,2,2,2,0,2,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1139,0,True,3,3,3,0,3,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1139,0,True,3,3,3,0,3,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1139,0,True,2,2,2,0,2,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1172,13,True,13,0,0,10,3,3,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1172,13,True,11,-2,2,10,1,3,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1172,13,True,12,-1,1,10,2,3,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1172,13,True,10,-3,3,10,0,3,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1172,13,True,2,-11,11,2,0,11,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1172,13,True,13,0,0,10,3,3,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1172,13,True,13,0,0,11,2,2,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1172,13,True,19,6,6,10,9,3,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1172,13,True,11,-2,2,9,2,4,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1172,13,True,10,-3,3,10,0,3,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1172,13,True,11,-2,2,10,1,3,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1172,13,True,11,-2,2,10,1,3,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1172,13,True,14,1,1,10,4,3,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1172,13,True,10,-3,3,10,0,3,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1172,13,True,1,-12,12,1,0,12,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1172,13,True,13,0,0,10,3,3,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1172,13,True,13,0,0,10,3,3,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1172,13,True,17,4,4,11,6,2,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1172,13,True,11,-2,2,10,1,3,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1172,13,True,10,-3,3,10,0,3,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1174,47,True,62,15,15,44,18,3,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1174,47,True,36,-11,11,31,5,16,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1174,47,True,54,7,7,43,11,4,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1174,47,True,37,-10,10,35,2,12,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1174,47,True,9,-38,38,9,0,38,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1174,47,True,59,12,12,45,14,2,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1174,47,True,57,10,10,43,14,4,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1174,47,True,73,26,26,46,27,1,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1174,47,True,48,1,1,38,10,9,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1174,47,True,44,-3,3,37,7,10,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1174,47,True,60,13,13,44,16,3,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1174,47,True,54,7,7,41,13,6,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1174,47,True,57,10,10,41,16,6,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1174,47,True,34,-13,13,32,2,15,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1174,47,True,10,-37,37,9,1,38,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1174,47,True,64,17,17,46,18,1,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1174,47,True,59,12,12,44,15,3,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1174,47,True,71,24,24,47,24,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1174,47,True,54,7,7,39,15,8,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1174,47,True,43,-4,4,36,7,11,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1175,25,True,38,13,13,24,14,1,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1175,25,True,26,1,1,21,5,4,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1175,25,True,38,13,13,23,15,2,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1175,25,True,29,4,4,23,6,2,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1175,25,True,7,-18,18,7,0,18,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1175,25,True,38,13,13,24,14,1,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1175,25,True,37,12,12,24,13,1,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1175,25,True,44,19,19,25,19,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1175,25,True,34,9,9,23,11,2,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1175,25,True,29,4,4,22,7,3,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1175,25,True,39,14,14,24,15,1,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1175,25,True,29,4,4,22,7,3,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1175,25,True,35,10,10,23,12,2,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1175,25,True,28,3,3,21,7,4,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1175,25,True,9,-16,16,8,1,17,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1175,25,True,38,13,13,25,13,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1175,25,True,35,10,10,23,12,2,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1175,25,True,46,21,21,25,21,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1175,25,True,32,7,7,23,9,2,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1175,25,True,31,6,6,23,8,2,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1177,5,True,8,3,3,5,3,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1177,5,True,6,1,1,5,1,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1177,5,True,8,3,3,5,3,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1177,5,True,6,1,1,5,1,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1177,5,True,4,-1,1,4,0,1,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1177,5,True,9,4,4,5,4,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1177,5,True,8,3,3,5,3,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1177,5,True,14,9,9,5,9,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1177,5,True,10,5,5,5,5,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1177,5,True,6,1,1,4,2,1,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1177,5,True,9,4,4,5,4,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1177,5,True,7,2,2,5,2,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1177,5,True,10,5,5,5,5,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1177,5,True,6,1,1,5,1,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1177,5,True,4,-1,1,4,0,1,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1177,5,True,8,3,3,5,3,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1177,5,True,10,5,5,5,5,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1177,5,True,14,9,9,5,9,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1177,5,True,8,3,3,5,3,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1177,5,True,8,3,3,5,3,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1179,1,True,3,2,2,1,2,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1179,1,True,3,2,2,1,2,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1179,1,True,4,3,3,1,3,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1179,1,True,3,2,2,1,2,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1179,1,True,2,1,1,1,1,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1179,1,True,3,2,2,1,2,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1179,1,True,3,2,2,1,2,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1179,1,True,7,6,6,1,6,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1179,1,True,4,3,3,1,3,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1179,1,True,3,2,2,1,2,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1179,1,True,4,3,3,1,3,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1179,1,True,3,2,2,1,2,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1179,1,True,3,2,2,1,2,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1179,1,True,3,2,2,1,2,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1179,1,True,2,1,1,1,1,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1179,1,True,4,3,3,1,3,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1179,1,True,4,3,3,1,3,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1179,1,True,6,5,5,1,5,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1179,1,True,4,3,3,1,3,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1179,1,True,3,2,2,1,2,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1201,30,True,28,-2,2,28,0,2,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1201,30,True,26,-4,4,26,0,4,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1201,30,True,28,-2,2,28,0,2,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1201,30,True,26,-4,4,26,0,4,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1201,30,True,28,-2,2,28,0,2,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1201,30,True,28,-2,2,28,0,2,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1201,30,True,26,-4,4,26,0,4,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1201,30,True,29,-1,1,29,0,1,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1201,30,True,25,-5,5,25,0,5,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1201,30,True,27,-3,3,27,0,3,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1202,2,True,2,0,0,2,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1205,12,True,11,-1,1,11,0,1,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1205,12,True,11,-1,1,11,0,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1205,12,True,11,-1,1,11,0,1,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1205,12,True,12,0,0,12,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1207,18,True,18,0,0,18,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1207,18,True,19,1,1,17,2,1,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1207,18,True,23,5,5,18,5,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1207,18,True,16,-2,2,15,1,3,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1207,18,True,15,-3,3,15,0,3,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1207,18,True,22,4,4,18,4,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1207,18,True,32,14,14,17,15,1,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1207,18,True,23,5,5,18,5,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1207,18,True,20,2,2,17,3,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1207,18,True,16,-2,2,15,1,3,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1207,18,True,19,1,1,17,2,1,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1207,18,True,19,1,1,18,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1207,18,True,21,3,3,18,3,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1207,18,True,15,-3,3,15,0,3,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1207,18,True,15,-3,3,15,0,3,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1207,18,True,19,1,1,18,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1207,18,True,26,8,8,18,8,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1207,18,True,21,3,3,17,4,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1207,18,True,17,-1,1,15,2,3,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1207,18,True,16,-2,2,15,1,3,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1209,36,True,37,1,1,36,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1209,36,True,37,1,1,36,1,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1209,36,True,36,0,0,35,1,1,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1209,36,True,36,0,0,35,1,1,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1209,36,True,35,-1,1,34,1,2,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1209,36,True,37,1,1,36,1,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1209,36,True,37,1,1,36,1,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1209,36,True,37,1,1,36,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1209,36,True,34,-2,2,33,1,3,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1209,36,True,36,0,0,35,1,1,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1209,36,True,37,1,1,36,1,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1209,36,True,35,-1,1,34,1,2,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1209,36,True,36,0,0,35,1,1,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1209,36,True,36,0,0,35,1,1,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1209,36,True,34,-2,2,33,1,3,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1209,36,True,37,1,1,36,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1209,36,True,37,1,1,36,1,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1209,36,True,37,1,1,36,1,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1209,36,True,34,-2,2,33,1,3,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1209,36,True,36,0,0,35,1,1,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1220,8,True,16,8,8,7,9,1,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1220,8,True,12,4,4,7,5,1,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1220,8,True,15,7,7,7,8,1,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1220,8,True,10,2,2,7,3,1,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1220,8,True,4,-4,4,2,2,6,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1220,8,True,15,7,7,7,8,1,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1220,8,True,16,8,8,8,8,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1220,8,True,17,9,9,7,10,1,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1220,8,True,19,11,11,7,12,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1220,8,True,11,3,3,6,5,2,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1220,8,True,15,7,7,8,7,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1220,8,True,13,5,5,7,6,1,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1220,8,True,14,6,6,7,7,1,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1220,8,True,10,2,2,7,3,1,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1220,8,True,5,-3,3,3,2,5,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1220,8,True,15,7,7,8,7,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1220,8,True,18,10,10,7,11,1,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1220,8,True,18,10,10,7,11,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1220,8,True,14,6,6,8,6,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1220,8,True,12,4,4,6,6,2,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1221,31,True,45,14,14,31,14,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1221,31,True,38,7,7,31,7,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1221,31,True,40,9,9,31,9,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1221,31,True,34,3,3,30,4,1,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1221,31,True,24,-7,7,24,0,7,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1221,31,True,44,13,13,31,13,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1221,31,True,42,11,11,31,11,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1221,31,True,54,23,23,31,23,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1221,31,True,38,7,7,30,8,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1221,31,True,37,6,6,29,8,2,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1221,31,True,42,11,11,31,11,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1221,31,True,39,8,8,31,8,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1221,31,True,43,12,12,31,12,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1221,31,True,37,6,6,31,6,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1221,31,True,22,-9,9,22,0,9,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1221,31,True,42,11,11,31,11,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1221,31,True,40,9,9,30,10,1,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1221,31,True,51,20,20,31,20,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1221,31,True,40,9,9,30,10,1,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1221,31,True,37,6,6,31,6,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1223,27,True,26,-1,1,26,0,1,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1223,27,True,24,-3,3,24,0,3,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1223,27,True,26,-1,1,26,0,1,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1223,27,True,24,-3,3,24,0,3,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1223,27,True,17,-10,10,17,0,10,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1223,27,True,26,-1,1,26,0,1,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1223,27,True,25,-2,2,24,1,3,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1223,27,True,28,1,1,27,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1223,27,True,26,-1,1,26,0,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1223,27,True,24,-3,3,24,0,3,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1223,27,True,26,-1,1,26,0,1,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1223,27,True,25,-2,2,24,1,3,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1223,27,True,26,-1,1,26,0,1,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1223,27,True,25,-2,2,25,0,2,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1223,27,True,18,-9,9,18,0,9,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1223,27,True,25,-2,2,25,0,2,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1223,27,True,27,0,0,27,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1223,27,True,30,3,3,27,3,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1223,27,True,27,0,0,27,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1223,27,True,23,-4,4,23,0,4,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1226,12,True,16,4,4,12,4,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1226,12,True,16,4,4,12,4,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1226,12,True,16,4,4,12,4,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1226,12,True,14,2,2,12,2,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1226,12,True,11,-1,1,10,1,2,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1226,12,True,15,3,3,12,3,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1226,12,True,16,4,4,12,4,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1226,12,True,19,7,7,12,7,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1226,12,True,16,4,4,12,4,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1226,12,True,14,2,2,12,2,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1226,12,True,16,4,4,12,4,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1226,12,True,18,6,6,12,6,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1226,12,True,16,4,4,12,4,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1226,12,True,14,2,2,12,2,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1226,12,True,11,-1,1,10,1,2,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1226,12,True,16,4,4,12,4,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1226,12,True,16,4,4,12,4,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1226,12,True,20,8,8,12,8,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1226,12,True,17,5,5,12,5,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1226,12,True,14,2,2,12,2,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1228,15,True,19,4,4,14,5,1,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1228,15,True,18,3,3,14,4,1,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1228,15,True,19,4,4,14,5,1,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1228,15,True,18,3,3,14,4,1,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1228,15,True,11,-4,4,10,1,5,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1228,15,True,19,4,4,14,5,1,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1228,15,True,18,3,3,13,5,2,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1228,15,True,21,6,6,14,7,1,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1228,15,True,19,4,4,14,5,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1228,15,True,19,4,4,14,5,1,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1228,15,True,20,5,5,14,6,1,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1228,15,True,18,3,3,14,4,1,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1228,15,True,20,5,5,14,6,1,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1228,15,True,17,2,2,14,3,1,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1228,15,True,11,-4,4,10,1,5,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1228,15,True,20,5,5,14,6,1,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1228,15,True,18,3,3,14,4,1,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1228,15,True,19,4,4,14,5,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1228,15,True,19,4,4,13,6,2,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1228,15,True,19,4,4,14,5,1,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1231,23,True,26,3,3,22,4,1,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1231,23,True,23,0,0,21,2,2,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1231,23,True,24,1,1,22,2,1,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1231,23,True,23,0,0,22,1,1,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1231,23,True,13,-10,10,13,0,10,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1231,23,True,26,3,3,22,4,1,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1231,23,True,26,3,3,22,4,1,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1231,23,True,28,5,5,22,6,1,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1231,23,True,24,1,1,21,3,2,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1231,23,True,22,-1,1,21,1,2,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1231,23,True,26,3,3,22,4,1,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1231,23,True,25,2,2,22,3,1,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1231,23,True,26,3,3,22,4,1,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1231,23,True,22,-1,1,22,0,1,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1231,23,True,12,-11,11,11,1,12,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1231,23,True,25,2,2,22,3,1,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1231,23,True,26,3,3,23,3,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1231,23,True,29,6,6,22,7,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1231,23,True,22,-1,1,20,2,3,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1231,23,True,23,0,0,21,2,2,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1232,7,True,9,2,2,7,2,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1232,7,True,7,0,0,7,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1232,7,True,9,2,2,7,2,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1232,7,True,8,1,1,7,1,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1232,7,True,4,-3,3,4,0,3,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1232,7,True,9,2,2,7,2,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1232,7,True,9,2,2,7,2,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1232,7,True,12,5,5,7,5,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1232,7,True,8,1,1,6,2,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1232,7,True,6,-1,1,6,0,1,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1232,7,True,11,4,4,7,4,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1232,7,True,7,0,0,7,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1232,7,True,9,2,2,7,2,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1232,7,True,7,0,0,7,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1232,7,True,3,-4,4,3,0,4,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1232,7,True,11,4,4,7,4,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1232,7,True,10,3,3,7,3,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1232,7,True,13,6,6,7,6,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1232,7,True,8,1,1,6,2,1,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1232,7,True,6,-1,1,6,0,1,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1234,12,True,14,2,2,12,2,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1234,12,True,14,2,2,12,2,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1234,12,True,15,3,3,12,3,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1234,12,True,14,2,2,12,2,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1234,12,True,10,-2,2,9,1,3,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1234,12,True,14,2,2,12,2,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1234,12,True,15,3,3,12,3,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1234,12,True,20,8,8,12,8,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1234,12,True,13,1,1,12,1,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1234,12,True,14,2,2,12,2,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1234,12,True,14,2,2,12,2,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1234,12,True,15,3,3,12,3,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1234,12,True,14,2,2,12,2,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1234,12,True,14,2,2,12,2,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1234,12,True,10,-2,2,9,1,3,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1234,12,True,13,1,1,12,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1234,12,True,13,1,1,12,1,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1234,12,True,19,7,7,12,7,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1234,12,True,12,0,0,11,1,1,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1234,12,True,15,3,3,12,3,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1235,39,True,39,0,0,38,1,1,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1235,39,True,37,-2,2,36,1,3,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1235,39,True,37,-2,2,36,1,3,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1235,39,True,38,-1,1,36,2,3,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1235,39,True,29,-10,10,28,1,11,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1235,39,True,39,0,0,38,1,1,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1235,39,True,37,-2,2,36,1,3,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1235,39,True,41,2,2,38,3,1,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1235,39,True,38,-1,1,36,2,3,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1235,39,True,36,-3,3,36,0,3,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1235,39,True,38,-1,1,37,1,2,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1235,39,True,37,-2,2,36,1,3,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1235,39,True,38,-1,1,37,1,2,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1235,39,True,38,-1,1,36,2,3,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1235,39,True,29,-10,10,28,1,11,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1235,39,True,39,0,0,38,1,1,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1235,39,True,38,-1,1,37,1,2,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1235,39,True,41,2,2,38,3,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1235,39,True,39,0,0,37,2,2,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1235,39,True,38,-1,1,37,1,2,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1239,17,True,13,-4,4,13,0,4,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1239,17,True,16,-1,1,16,0,1,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1239,17,True,13,-4,4,13,0,4,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1239,17,True,17,0,0,17,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1239,17,True,16,-1,1,16,0,1,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1250,166,True,155,-11,11,153,2,13,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1250,166,True,158,-8,8,154,4,12,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1250,166,True,154,-12,12,152,2,14,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1250,166,True,153,-13,13,152,1,14,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1250,166,True,136,-30,30,128,8,38,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1250,166,True,153,-13,13,151,2,15,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1250,166,True,158,-8,8,155,3,11,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1250,166,True,159,-7,7,151,8,15,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1250,166,True,153,-13,13,152,1,14,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1250,166,True,155,-11,11,154,1,12,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1250,166,True,156,-10,10,153,3,13,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1250,166,True,154,-12,12,153,1,13,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1250,166,True,157,-9,9,154,3,12,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1250,166,True,154,-12,12,153,1,13,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1250,166,True,132,-34,34,125,7,41,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1250,166,True,154,-12,12,152,2,14,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1250,166,True,154,-12,12,152,2,14,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1250,166,True,156,-10,10,152,4,14,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1250,166,True,151,-15,15,150,1,16,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1250,166,True,154,-12,12,154,0,12,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1252,228,True,221,-7,7,218,3,10,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1252,228,True,208,-20,20,206,2,22,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1252,228,True,219,-9,9,217,2,11,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1252,228,True,213,-15,15,212,1,16,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1252,228,True,167,-61,61,163,4,65,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1252,228,True,220,-8,8,218,2,10,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1252,228,True,220,-8,8,215,5,13,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1252,228,True,226,-2,2,218,8,10,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1252,228,True,205,-23,23,202,3,26,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1252,228,True,215,-13,13,213,2,15,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1252,228,True,220,-8,8,219,1,9,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1252,228,True,215,-13,13,214,1,14,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1252,228,True,221,-7,7,218,3,10,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1252,228,True,215,-13,13,214,1,14,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1252,228,True,169,-59,59,164,5,64,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1252,228,True,221,-7,7,218,3,10,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1252,228,True,222,-6,6,219,3,9,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1252,228,True,225,-3,3,218,7,10,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1252,228,True,205,-23,23,203,2,25,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1252,228,True,215,-13,13,213,2,15,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1256,12,True,13,1,1,12,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1256,12,True,11,-1,1,11,0,1,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1256,12,True,14,2,2,12,2,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1256,12,True,13,1,1,12,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1256,12,True,11,-1,1,11,0,1,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1256,12,True,13,1,1,12,1,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1256,12,True,12,0,0,12,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1257,15,True,14,-1,1,13,1,2,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1257,15,True,13,-2,2,12,1,3,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1257,15,True,16,1,1,15,1,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1257,15,True,15,0,0,15,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1258,29,True,24,-5,5,24,0,5,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1258,29,True,28,-1,1,28,0,1,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1258,29,True,24,-5,5,24,0,5,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1258,29,True,21,-8,8,21,0,8,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1258,29,True,28,-1,1,27,1,2,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1258,29,True,29,0,0,28,1,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1258,29,True,25,-4,4,25,0,4,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1258,29,True,27,-2,2,27,0,2,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1260,47,True,46,-1,1,46,0,1,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1260,47,True,36,-11,11,36,0,11,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1260,47,True,47,0,0,46,1,1,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1260,47,True,43,-4,4,43,0,4,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1260,47,True,44,-3,3,44,0,3,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1260,47,True,36,-11,11,35,1,12,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1260,47,True,46,-1,1,45,1,2,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1260,47,True,43,-4,4,43,0,4,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1260,47,True,45,-2,2,45,0,2,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1261,21,True,22,1,1,21,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1261,21,True,21,0,0,21,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1261,21,True,21,0,0,21,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1261,21,True,21,0,0,21,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1261,21,True,21,0,0,17,4,4,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1261,21,True,22,1,1,21,1,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1261,21,True,22,1,1,21,1,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1261,21,True,26,5,5,21,5,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1261,21,True,21,0,0,20,1,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1261,21,True,21,0,0,21,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1261,21,True,22,1,1,21,1,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1261,21,True,21,0,0,21,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1261,21,True,22,1,1,21,1,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1261,21,True,21,0,0,21,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1261,21,True,22,1,1,17,5,4,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1261,21,True,22,1,1,21,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1261,21,True,22,1,1,21,1,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1261,21,True,24,3,3,21,3,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1261,21,True,22,1,1,21,1,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1261,21,True,21,0,0,21,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1262,28,True,29,1,1,28,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1262,28,True,28,0,0,28,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1262,28,True,29,1,1,28,1,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1262,28,True,28,0,0,28,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1262,28,True,24,-4,4,22,2,6,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1262,28,True,29,1,1,28,1,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1262,28,True,28,0,0,28,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1262,28,True,30,2,2,28,2,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1262,28,True,28,0,0,28,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1262,28,True,29,1,1,28,1,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1262,28,True,29,1,1,28,1,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1262,28,True,29,1,1,28,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1262,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1262,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1262,28,True,22,-6,6,21,1,7,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1262,28,True,29,1,1,28,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1262,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1262,28,True,31,3,3,28,3,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1262,28,True,28,0,0,28,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1262,28,True,29,1,1,28,1,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1263,30,True,29,-1,1,27,2,3,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1263,30,True,29,-1,1,25,4,5,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1263,30,True,31,1,1,29,2,1,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1263,30,True,32,2,2,29,3,1,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1263,30,True,29,-1,1,25,4,5,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1263,30,True,31,1,1,29,2,1,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1263,30,True,28,-2,2,28,0,2,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1263,30,True,29,-1,1,29,0,1,,5184,3456,27.2
+chromium,rotate,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,unseen,1266,6,True,5,-1,1,5,0,1,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,unseen,1266,6,True,7,1,1,6,1,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,unseen,1266,6,True,5,-1,1,5,0,1,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,unseen,1266,6,True,7,1,1,6,1,0,,5184,3456,27.2
+webkit,glare,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,unseen,1266,6,True,6,0,0,6,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,tail,1280,1,True,2,1,1,1,1,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,tail,1280,1,True,1,0,0,1,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,tail,1280,1,True,2,1,1,1,1,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,tail,1280,1,True,1,0,0,1,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,tail,1280,1,True,1,0,0,1,0,0,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,tail,1280,1,True,2,1,1,1,1,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,tail,1280,1,True,2,1,1,1,1,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,tail,1280,1,True,3,2,2,1,2,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,tail,1280,1,True,1,0,0,1,0,0,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,tail,1280,1,True,1,0,0,1,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,tail,1280,1,True,2,1,1,1,1,0,,5184,3456,27.2
+webkit,small,primary,fresh,tail,1280,1,True,2,1,1,1,1,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,tail,1280,1,True,2,1,1,1,1,0,,5184,3456,27.2
+webkit,dim,primary,fresh,tail,1280,1,True,1,0,0,1,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,tail,1280,1,True,1,0,0,1,0,0,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,tail,1280,1,True,2,1,1,1,1,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,tail,1280,1,True,2,1,1,1,1,0,,5184,3456,27.2
+webkit,bright,primary,fresh,tail,1280,1,True,3,2,2,1,2,0,,5184,3456,27.2
+webkit,glare,primary,fresh,tail,1280,1,True,1,0,0,1,0,0,,5184,3456,27.2
+webkit,shadow,primary,fresh,tail,1280,1,True,1,0,0,1,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,tail,1281,63,True,62,-1,1,62,0,1,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,tail,1281,63,True,59,-4,4,59,0,4,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,27.2
+webkit,small,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,27.2
+webkit,dim,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,27.2
+webkit,wide,primary,fresh,tail,1281,63,True,63,0,0,62,1,1,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,27.2
+webkit,bright,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,27.2
+webkit,glare,primary,fresh,tail,1281,63,True,59,-4,4,59,0,4,,5184,3456,27.2
+webkit,shadow,primary,fresh,tail,1281,63,True,63,0,0,63,0,0,,5184,3456,27.2
+chromium,rotate,primary,fresh,tail,1282,86,True,86,0,0,81,5,5,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,tail,1282,86,True,85,-1,1,79,6,7,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,tail,1282,86,True,89,3,3,81,8,5,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,tail,1282,86,True,78,-8,8,76,2,10,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,tail,1282,86,True,78,-8,8,74,4,12,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,tail,1282,86,True,87,1,1,81,6,5,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,tail,1282,86,True,100,14,14,80,20,6,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,tail,1282,86,True,110,24,24,81,29,5,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,tail,1282,86,True,80,-6,6,75,5,11,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,tail,1282,86,True,84,-2,2,81,3,5,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,tail,1282,86,True,85,-1,1,81,4,5,,5184,3456,27.2
+webkit,small,primary,fresh,tail,1282,86,True,82,-4,4,78,4,8,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,tail,1282,86,True,86,0,0,79,7,7,,5184,3456,27.2
+webkit,dim,primary,fresh,tail,1282,86,True,76,-10,10,75,1,11,,5184,3456,27.2
+webkit,wide,primary,fresh,tail,1282,86,True,77,-9,9,72,5,14,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,tail,1282,86,True,85,-1,1,81,4,5,,5184,3456,27.2
+webkit,compressed,primary,fresh,tail,1282,86,True,93,7,7,81,12,5,,5184,3456,27.2
+webkit,bright,primary,fresh,tail,1282,86,True,115,29,29,82,33,4,,5184,3456,27.2
+webkit,glare,primary,fresh,tail,1282,86,True,81,-5,5,76,5,10,,5184,3456,27.2
+webkit,shadow,primary,fresh,tail,1282,86,True,82,-4,4,80,2,6,,5184,3456,27.2
+chromium,rotate,primary,fresh,tail,1283,39,True,44,5,5,39,5,0,,5184,3456,153.0.8010.12
+chromium,small,primary,fresh,tail,1283,39,True,38,-1,1,38,0,1,Small photo. Check closely for missed insects.,5184,3456,153.0.8010.12
+chromium,medium,primary,fresh,tail,1283,39,True,43,4,4,39,4,0,,5184,3456,153.0.8010.12
+chromium,dim,primary,fresh,tail,1283,39,True,39,0,0,38,1,1,,5184,3456,153.0.8010.12
+chromium,wide,primary,fresh,tail,1283,39,True,38,-1,1,38,0,1,,5184,3456,153.0.8010.12
+chromium,wide-crop,primary,fresh,tail,1283,39,True,43,4,4,39,4,0,,5184,3456,153.0.8010.12
+chromium,compressed,primary,fresh,tail,1283,39,True,42,3,3,39,3,0,,5184,3456,153.0.8010.12
+chromium,bright,primary,fresh,tail,1283,39,True,44,5,5,39,5,0,,5184,3456,153.0.8010.12
+chromium,glare,primary,fresh,tail,1283,39,True,38,-1,1,35,3,4,,5184,3456,153.0.8010.12
+chromium,shadow,primary,fresh,tail,1283,39,True,41,2,2,38,3,1,,5184,3456,153.0.8010.12
+webkit,rotate,primary,fresh,tail,1283,39,True,44,5,5,39,5,0,,5184,3456,27.2
+webkit,small,primary,fresh,tail,1283,39,True,39,0,0,38,1,1,Small photo. Check closely for missed insects.,5184,3456,27.2
+webkit,medium,primary,fresh,tail,1283,39,True,43,4,4,39,4,0,,5184,3456,27.2
+webkit,dim,primary,fresh,tail,1283,39,True,39,0,0,38,1,1,,5184,3456,27.2
+webkit,wide,primary,fresh,tail,1283,39,True,37,-2,2,37,0,2,,5184,3456,27.2
+webkit,wide-crop,primary,fresh,tail,1283,39,True,43,4,4,39,4,0,,5184,3456,27.2
+webkit,compressed,primary,fresh,tail,1283,39,True,42,3,3,39,3,0,,5184,3456,27.2
+webkit,bright,primary,fresh,tail,1283,39,True,45,6,6,39,6,0,,5184,3456,27.2
+webkit,glare,primary,fresh,tail,1283,39,True,36,-3,3,33,3,6,,5184,3456,27.2
+webkit,shadow,primary,fresh,tail,1283,39,True,40,1,1,38,2,1,,5184,3456,27.2

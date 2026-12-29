@@ -1,0 +1,69 @@
+SCOUTLEAF
+A field notebook for whitefly checks
+
+START HERE
+
+Open Scoutleaf.html in a desktop browser. Select Try the demo and check
+the circles. Choose Confirm count. The history and economics are fictional.
+The demo works offline and requires no hardware or pesticide.
+
+Read the result for two equal seven-day cards. With 19 confirmed against
+an earlier count of 38, the daily catch fell 50%. At C$4 of margin per
+saleable plant, a C$84 spray would need to protect 21 plants to break even.
+Enter 30 in the what-if field. Tap Save review, then Save image. Close
+the preview and change the leaf check to More.
+The app shows what changed. It cannot measure profit or prove a spray worked.
+
+LIVE PHONE DEMO
+
+1. Put the phone and computer on one trusted Wi-Fi network. The preview
+   shares the demo with anyone who can reach the computer on that network.
+2. On a Mac with Node.js 22 or later, open source/Phone demo.command.
+   Press Return, leave the window open, then scan its QR code on the phone.
+   Other systems can run these commands in the source folder.
+
+   node build.mjs
+   node tools/serve.mjs --lan
+
+3. On the phone, select Try the demo, Change photo, then Take a photo.
+   Point it at the card on page 2 of the field guide. Use the original
+   sample-card.jpg with Choose photo if the print or screen looks unclear.
+4. If the card looks small, tap Crop to card. Drag the corners around one
+   whole card and choose Rescan card. Check for missed whiteflies.
+5. Press Control-C on the computer to stop the preview.
+
+CHECK THE COUNTER
+
+Open Practice cards/Start here.html for a five-photo exercise. Then open
+Scoutleaf-accuracy.html to inspect 256 real photos. Switch to the
+independent collection to see where the count fails. Use the switches to
+compare Scoutleaf with human labels. The demo card was used in training.
+
+Choose Test my cards inside the accuracy report. Count one side by hand
+before selecting its photo. Repeat for different traps and save the CSV
+before closing the tab. The test does not save photos or journal entries.
+On your own cards, use Review in sections or enter a hand count.
+
+IN THE KIT
+
+Scoutleaf.html                 The complete, offline app
+Scoutleaf-field-guide.pdf      Demo script, practice card and log sheet
+Scoutleaf-walkthrough.mp4      Silent 24-second screen demo
+Scoutleaf-accuracy.html        Interactive photo and counting audit
+Scoutleaf-accuracy.csv         One row per photo and browser
+Scoutleaf-review.png           Example field note with fictional figures
+sample-card.jpg                Demo photo used in training
+Practice cards/                Five full-size CC0 photos outside training
+source/README.md               Setup, real field checks and development
+source/docs/examples/          Practice CSV files for an empty test profile
+source/docs/model.md           Detector evaluation and limitations
+source/archive/                The earlier notebook and its companion tools
+
+Real records stay in the browser used to create them. Save the marked
+photo before leaving the review if you need a copy. To move the journal,
+choose Journal → Backup → Download backup. Keep the file private. Use
+Choose backup on the second device and review the entries before adding
+them. The backup includes stations and entries. Photos stay out.
+
+The detector only suggests adult whiteflies on yellow sticky cards.
+Confirm every mark. Never apply pesticide for a demonstration.

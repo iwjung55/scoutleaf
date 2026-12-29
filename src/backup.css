@@ -1,0 +1,8 @@
+.backup{overflow-wrap:anywhere}
+.backup>strong{display:block;color:var(--sage);margin-bottom:8px}
+.backup .btn+.restoreFile{margin-top:23px;padding-top:20px;border-top:1px solid var(--line)}
+.backup .fieldError{margin:0;padding-bottom:0}
+#backupList{list-style:none;max-height:min(36svh,325px);overflow:auto;overscroll-behavior:contain;font-size:14px}
+#backupList li{border-top:1px solid var(--line);padding:11px 0}
+#backupList span{display:block;color:var(--muted);white-space:pre-wrap}
+@media(max-width:480px){.backup .btn{width:100%}}

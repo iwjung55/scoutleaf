@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 210 150" width="210" height="150" fill="none" stroke="#163926" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5">
+ <defs>
+  <g id="trapBlade">
+   <path d="M0 0C4-4 3-9 9-14L9-11Q14-19 22-21L20-16Q25-16 28-12Q31-18 39-19L38-16L45-17L42-13L50-15L49-12Q54-14 59-12L57-10C69-10 71-5 81-4Q70-1 64 4L63 2Q60 7 53 8L54 6L47 11L48 8Q40 15 33 14L35 10Q29 10 26 7Q22 14 13 15L15 12Q5 12 0 0Z"/>
+   <path fill="#163926" stroke="none" d="M-2 0Q15-4 31-3Q61-3 78-4Q60-2 35-1.8Q15-2 0 1Z"/>
+   <path stroke-width=".95" d="M2 0Q10-4 18-16M3 0Q8 6 18 10M14-2L24-12M16-2Q21 4 25 5M26-2Q34-7 41-15M30-2Q35 5 43 9M39-2L48-12M44-2L52 5M50-3L57-10M57-3L62 2M61-3L66-7"/>
+   <path stroke-width=".66" d="M4-5L8-10M6-5L11-12M10-5L17-13M10-4L21-15M12-4L22-13M17-4L24-10M20-4L27-10M23-4L28-9M27-5L31-11M32-8L34-13M33-4L41-12M36-4L40-8M43-5L46-8M47-5L51-9M52-6L54-8M57-5L61-8M63-5L65-6M6 6L11 9M7 1L18 8M10 1L19 7M13 0L22 6M16 0L21 4M21 0L27 4M24 0L29 3M27 0L34 6M30 1L37 8M36 2L41 6M36 0L45 6M40 0L46 4M44 0L48 3M49 0L52 2M51-1L55 2M55-1L57 1"/>
+  </g>
+  <g id="fruit">
+   <path d="M-3-14C-18-19-23-4-17 8C-14 15-5 19 5 17C14 15 21 2 17-7Q14-17 4-14"/>
+   <path fill="#163926" stroke-width=".6" d="M-2-14Q-7-18-15-12Q-9-14-5-12L-11-6Q-3-11-1-11L2-5L2-11L12-9Q8-13 5-13L11-16L2-15L1-18H-2Z"/>
+   <path stroke-width=".8" d="M-12-9Q-17-6-16 2M-12-6Q-15-2-14 5M-11-3L-12 0M12-6Q18-1 10 10M13 1Q13 11 2 15M10 4Q8 12-2 15M7 7Q3 13-4 14M2 10L-5 12M-11 9Q-9 13-5 15M-7 10L-3 13M-3 12L1 15M1 11L5 14M5 10L8 12M8 8L11 10M11 6L13 7"/>
+  </g>
+  <g id="speck" stroke-width=".8">
+   <path d="M0-1L-1 1Q-1 2 0 1L1 0Q2 2 2 1Q2-1 0-1M0-1L-1-2M0-1L1-2"/>
+  </g>
+ </defs>
+ <path d="M81 137C78 108 90 91 86 65Q86 47 101 30L117 14M85 137C82 109 95 89 90 65Q90 48 104 32L119 15M81 137Q83 139 85 137M117 14L119 15"/>
+ <path d="M87 80Q79 70 70 69M86 84Q77 73 70 71M90 64Q99 56 102 47M90 68Q101 57 104 47M94 40Q89 34 81 33M96 37Q90 31 82 31M107 27Q126 26 144 18M104 31Q125 30 145 20"/>
+ <path stroke-width=".8" d="M83 135Q82 123 86 109M87 101L89 84M88 75L88 63M90 54L92 49M97 39L105 29M80 126L78 124M81 118L78 116M86 125L88 123M88 106L91 103M86 91L82 89M92 77L95 74M86 62L83 60M104 25V22M109 31L111 33M127 25L128 28"/>
+ <use xlink:href="#trapBlade" transform="translate(82 33) rotate(-154) scale(.64 .78)"/>
+ <use xlink:href="#trapBlade" transform="translate(71 70) rotate(-151) scale(.75 .87)"/>
+ <use xlink:href="#trapBlade" transform="translate(103 48) rotate(-48) scale(.32 .47)"/>
+ <use xlink:href="#trapBlade" transform="translate(143 19) rotate(17) scale(.54 .57)"/>
+ <path d="M83 84Q70 75 59 83Q41 85 36 85M83 87Q74 79 60 85Q42 88 38 88M66 83Q71 87 69 99M69 82Q74 89 71 99"/>
+ <use xlink:href="#fruit" transform="translate(35 104) rotate(6)"/>
+ <use xlink:href="#fruit" transform="translate(67 115) rotate(7) scale(.83)"/>
+ <g transform="translate(114 52) rotate(6)">
+  <path fill="#ffde36" d="M0 0H58V74H0Z"/>
+  <path d="M58 0L60 2V76H2L0 74"/>
+  <path stroke-width=".8" d="M3 4V70H50M6 71V68M48 72L56 64M52 72L56 68M55 72L56 71M54 4H56V22"/>
+  <circle cx="29" cy="6" r="2.3" fill="#163926"/>
+  <use xlink:href="#speck" transform="translate(12 16) rotate(27)"/>
+  <use xlink:href="#speck" transform="translate(44 24) rotate(-55)"/>
+  <use xlink:href="#speck" transform="translate(16 40) rotate(-28)"/>
+  <use xlink:href="#speck" transform="translate(35 51) rotate(140)"/>
+  <use xlink:href="#speck" transform="translate(21 27) rotate(155)"/>
+  <use xlink:href="#speck" transform="translate(13 59) rotate(47)"/>
+  <use xlink:href="#speck" transform="translate(39 36) rotate(58)"/>
+  <path stroke-width="1.5" d="M8 32h.3M28 23h.2M40 17h.2M45 20h.2M34 34h.3M23 34h.2M28 55h.2M48 60h.2M10 50h.2M43 46h.2M24 64h.2"/>
+ </g>
+ <path d="M142 61Q135 42 135 22C135 16 142 15 142 20Q145 38 142 61"/>
+</svg>

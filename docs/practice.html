@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five practice cards · Scoutleaf</title>
+<style>
+@font-face{font-family:DM;src:url("../source/assets/sans.woff2")}
+@font-face{font-family:Book;src:url("../source/assets/serif.woff2")}
+@font-face{font-family:Notes;src:url("../source/assets/pencil.woff2")}
+*{box-sizing:border-box}html{color-scheme:dark;background:#181a18;color:#f4f1e7}
+body{max-width:790px;margin:auto;padding:0 22px 60px;font:17px/1.55 DM,sans-serif;font-variant-numeric:tabular-nums}
+header,section{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #41433c;padding:17px 0}
+header{font:31px Book,serif}header span{font:24px Notes,cursive;color:#f1d478}
+h1{font:clamp(48px,8vw,75px)/1.04 Book,serif;margin:36px 0 12px;letter-spacing:-.015em}
+p{color:#bfc1b7;margin:12px 0 20px;text-wrap:pretty}
+b,summary{font-weight:540;color:#f4f1e7}a{color:inherit;text-underline-offset:4px}summary{cursor:pointer;display:list-item;padding:8px 0}summary:hover,a:hover{color:#f1d478}
+section{display:grid;grid-template-columns:1fr minmax(100px,1fr);gap:10px 24px}
+section div{display:flex;align-items:center;gap:15px}
+section p{font-size:15px;margin:3px 0 11px}
+section img{width:clamp(56px,16vw,132px);height:auto;border-radius:2px;transform:rotate(-2deg)}
+section:nth-of-type(2n) img{transform:rotate(2deg)}
+section a{color:#c5d4b2}details{align-self:center}
+small{color:#bfc1b7;font-size:14px;display:block;margin-top:32px}
+.open{display:inline-block;color:#1a1d17;font-weight:540;background:#f1d478;text-decoration:none;padding:12px 20px;border-radius:7px;margin:4px 0 24px}
+.open:hover{color:#181a18;background:#f8e3a2}
+@media(max-width:550px){body{font-size:15px}section{gap:9px}section div{gap:8px}section img{width:52px}header span{font-size:21px}}
+</style></head><body>
+<header>Scoutleaf <span>the practice drawer</span></header>
+<main>
+<h1>Can you spot the misses?</h1>
+<p>These five photos were left out of training. Start with any one. Count the adult whiteflies before you look at the answer.</p>
+<p>Open Scoutleaf, select <b>Try the demo → Change photo → Choose photo</b> and pick a JPEG in the <b>Practice cards</b> folder. Use <b>Review in sections</b> and zoom to check your work. Stay in demo mode to keep the practice count out of your journal.</p>
+<a class="open" href="../Scoutleaf.html" target="_blank" rel="noopener">Open Scoutleaf ↗</a>
+<section><div><img src="1207.jpg" alt=""><a href="1207.jpg" target="_blank" rel="noopener">1207.jpg</a></div><details><summary>Check count</summary><p>18 whiteflies. The two browsers disagreed by one.</p><a href="../Scoutleaf-accuracy.html#photo-1207">Inspect label positions</a></details></section>
+<section><div><img src="1209.jpg" alt=""><a href="1209.jpg" target="_blank" rel="noopener">1209.jpg</a></div><details><summary>Check count</summary><p>36 whiteflies. Look for stray circles.</p><a href="../Scoutleaf-accuracy.html#photo-1209">Inspect label positions</a></details></section>
+<section><div><img src="1025.jpg" alt=""><a href="1025.jpg" target="_blank" rel="noopener">1025.jpg</a></div><details><summary>Check count</summary><p>No labeled whiteflies. Both browsers added a circle.</p><a href="../Scoutleaf-accuracy.html#photo-1025">Inspect label positions</a></details></section>
+<section><div><img src="1135.jpg" alt=""><a href="1135.jpg" target="_blank" rel="noopener">1135.jpg</a></div><details><summary>Check count</summary><p>31 whiteflies. Both browsers missed two.</p><a href="../Scoutleaf-accuracy.html#photo-1135">Inspect label positions</a></details></section>
+<section><div><img src="1258.jpg" alt=""><a href="1258.jpg" target="_blank" rel="noopener">1258.jpg</a></div><details><summary>Check count</summary><p>29 whiteflies. Zoom into the third section to separate the close pair.</p><a href="../Scoutleaf-accuracy.html#photo-1258">Inspect label positions</a></details></section>
+<p>The demo provides fictional dates, previous count, plant check and spray cost. These photos do not document a treatment. Suggestions can change with the browser and image quality.</p>
+</main>
+<small>Original CC0 photographs from the <a href="https://github.com/md-121/yellow-sticky-traps-dataset">corrected yellow sticky traps dataset</a> by M. Deserno and A. Briassouli with C. Vey, based on Nieuwenhuizen et al. Counts use the authors’ whitefly labels.</small>
+</body></html>
